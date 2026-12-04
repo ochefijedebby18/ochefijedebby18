@@ -1,4 +1,4 @@
-# Hi, I'm Angel 👋
+# Hi, I'm Angel
 
 ### Aspiring AI Engineer | Software Developer | Technology Enthusiast
 
