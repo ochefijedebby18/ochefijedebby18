@@ -62,4 +62,12 @@ I believe in learning by building, understanding the fundamentals, and continuou
 
 ---
 
+Connect With Me
+
+GitHub: ochefijedebby18
+
+LinkedIn: Ochefije Endurance
+
+Email: enduranceochefije@gmail.com
+
 *Learning. Building. Experimenting. Growing.*
